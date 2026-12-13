@@ -7,6 +7,10 @@ tag (`vX.Y.Z`), which `install.sh --version` installs.
 
 ## [Unreleased]
 
+### Changed
+
+- README: the `install.sh` examples install `v0.2.0`, the latest version.
+
 ## [0.2.0] - 2026-11-27
 
 ### Added
