@@ -91,13 +91,13 @@ macOS and Linux (including WSL). It needs `git`.
 Install into the current git repository (`.claude/skills/show-and-grill/`, plus a link at `.agents/skills/show-and-grill` for Codex):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --version v0.1.0
+curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --version v0.2.0
 ```
 
 Install for the user, under `$HOME` (`~/.claude/skills/` and `~/.agents/skills/`):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --user --version v0.1.0
+curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --user --version v0.2.0
 ```
 
 | Option | Meaning |

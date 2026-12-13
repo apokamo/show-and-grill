@@ -93,13 +93,13 @@ macOS と Linux（WSL を含む）で使えます。`git` が要ります。
 今いる git リポジトリに入れる（`.claude/skills/show-and-grill/` と、Codex 用に `.agents/skills/show-and-grill` のリンク）:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --version v0.1.0
+curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --version v0.2.0
 ```
 
 利用者の全体に、`$HOME` の下に入れる（`~/.claude/skills/` と `~/.agents/skills/`）:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --user --version v0.1.0
+curl -fsSL https://raw.githubusercontent.com/apokamo/show-and-grill/main/install.sh | sh -s -- --user --version v0.2.0
 ```
 
 | オプション | 意味 |
